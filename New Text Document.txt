@@ -1,0 +1,1 @@
+node h6.js https://www.pella.app/signup 60 100 50 proxy.txt --spoof --cache --origin
